@@ -33,7 +33,8 @@ jobs:
       - name: Comprobar los enlaces
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-retries 2 "**/*.html"
+          # LinkedIn responde 999 a los robots aunque el perfil existe: falso positivo declarado.
+          args: --no-progress --max-retries 2 --exclude "https://www.linkedin.com/.*" "**/*.html"
           fail: true
   formato:
     name: Formato
