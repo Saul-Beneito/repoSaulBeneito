@@ -6,10 +6,10 @@ Portfolio personal de Saúl Beneito, estudiante del Grado Superior de Desarrollo
 
 ## Proyectos que enseña
 
-| Proyecto                                                                          | Tecnologías                                  |
-| --------------------------------------------------------------------------------- | -------------------------------------------- |
-| [Papelería Sambori](https://sambori-web-758961810547.europe-southwest1.run.app)   | Angular, Spring Boot, PostgreSQL, Cloud Run  |
-| [Mussic Sonnar](https://mussic-web-1099329452852.europe-southwest1.run.app)       | Next.js, NestJS, PostgreSQL, Cloud Run       |
+| Proyecto                                                                        | Tecnologías                                 |
+| ------------------------------------------------------------------------------- | ------------------------------------------- |
+| [Papelería Sambori](https://sambori-web-758961810547.europe-southwest1.run.app) | Angular, Spring Boot, PostgreSQL, Cloud Run |
+| [Mussic Sonnar](https://mussic-web-1099329452852.europe-southwest1.run.app)     | Next.js, NestJS, PostgreSQL, Cloud Run      |
 
 ## Cómo se publica
 
@@ -21,11 +21,11 @@ Portfolio personal de Saúl Beneito, estudiante del Grado Superior de Desarrollo
 
 Cada pull request pasa por [`.github/workflows/ci.yml`](.github/workflows/ci.yml). Los cuatro checks son obligatorios para fusionar:
 
-| Check                  | Qué comprueba                                                                   |
-| ---------------------- | ------------------------------------------------------------------------------- |
-| HTML válido            | `html-validate` con la configuración de [`.htmlvalidate.json`](.htmlvalidate.json) |
-| Enlaces vivos          | Que todos los enlaces respondan (Lychee)                                        |
-| Formato                | Que HTML, CSS, JSON y Markdown sigan el formato de Prettier                     |
+| Check                  | Qué comprueba                                                                                      |
+| ---------------------- | -------------------------------------------------------------------------------------------------- |
+| HTML válido            | `html-validate` con la configuración de [`.htmlvalidate.json`](.htmlvalidate.json)                 |
+| Enlaces vivos          | Que todos los enlaces respondan (Lychee)                                                           |
+| Formato                | Que HTML, CSS, JSON y Markdown sigan el formato de Prettier                                        |
 | Presupuesto de calidad | Lighthouse: accesibilidad, SEO y buenas prácticas ≥ 0,9 ([`lighthouserc.json`](lighthouserc.json)) |
 
 ### Excepciones declaradas
